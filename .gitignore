@@ -1,0 +1,36 @@
+# Data folder - exclude all generated CSV data
+apr_data/
+
+# Python virtual environment
+.venv/
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Old/deprecated scripts (keeping only new comprehensive generators)
+generate_synthetic_data.py
+generate_multi_year_data.py
