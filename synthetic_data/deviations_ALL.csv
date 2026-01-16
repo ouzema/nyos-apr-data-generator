@@ -1,0 +1,16 @@
+Deviation ID,Lot Number,Date Opened,Deviation Type,Category,Description,Root Cause,Impact,Status,CAPA Required
+DEV-2021-0001,4B044,2021-11-08,Documentation Error,QA,Investigation required for 4B044 - Documentation Error,Raw Material Quality,Major,Closed,No
+DEV-2021-0002,4B046,2021-11-24,OOS Result,QC,Investigation required for 4B046 - OOS Result,Raw Material Quality,Critical,Closed,Yes
+DEV-2022-0003,4C043,2022-11-02,OOS Result,QC,Investigation required for 4C043 - OOS Result,Environmental Factors,Major,Closed,No
+DEV-2023-0004,4D001,2023-01-02,Documentation Error,QA,Investigation required for 4D001 - Documentation Error,Procedure Not Followed,Major,Under Investigation,Yes
+DEV-2023-0005,4D004,2023-01-22,Process Deviation,Manufacturing,Investigation required for 4D004 - Process Deviation,Calibration Drift,Major,Open,No
+DEV-2023-0006,4D011,2023-03-18,Process Deviation,Manufacturing,Investigation required for 4D011 - Process Deviation,Raw Material Quality,Major,Open,Yes
+DEV-2023-0007,4D022,2023-05-31,Environmental Excursion,Facilities,Investigation required for 4D022 - Environmental Excursion,Calibration Drift,Major,Closed,Yes
+DEV-2023-0008,4D026,2023-07-02,Equipment Failure,Maintenance,Investigation required for 4D026 - Equipment Failure,Procedure Not Followed,Critical,Closed,Yes
+DEV-2023-0009,4D030,2023-08-03,OOS Result,QC,Investigation required for 4D030 - OOS Result,Environmental Factors,Major,Closed,No
+DEV-2024-0010,4E039,2024-10-07,Environmental Excursion,Facilities,Investigation required for 4E039 - Environmental Excursion,Equipment Malfunction,Minor,Under Investigation,No
+DEV-2024-0011,4E043,2024-11-05,Documentation Error,QA,Investigation required for 4E043 - Documentation Error,Raw Material Quality,Critical,Under Investigation,Yes
+DEV-2024-0012,4E044,2024-11-07,Equipment Failure,Maintenance,Investigation required for 4E044 - Equipment Failure,Human Error,Critical,Closed,Yes
+DEV-2024-0013,4E046,2024-11-26,Documentation Error,QA,Investigation required for 4E046 - Documentation Error,Procedure Not Followed,Major,Closed,Yes
+DEV-2024-0014,4E047,2024-12-01,Environmental Excursion,Facilities,Investigation required for 4E047 - Environmental Excursion,Equipment Malfunction,Minor,Under Investigation,No
+DEV-2025-0015,4F044,2025-11-09,Process Deviation,Manufacturing,Investigation required for 4F044 - Process Deviation,Environmental Factors,Critical,Open,Yes

@@ -1,0 +1,15 @@
+{
+  "total_batches": 300,
+  "date_range": "2020-01-03 to 2025-12-26",
+  "total_qc_tests": 1800,
+  "total_deviations": 15,
+  "release_rate": 100.0,
+  "years": [
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025
+  ]
+}
